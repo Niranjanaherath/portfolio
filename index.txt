@@ -1,85 +1,244 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Personal Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niranjana | Personal Portfolio</title>
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header>
-    <div class="photo">
-        <img src="profile.png" alt="Profile Photo">
-    </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="logo">N<span>.</span></a>
 
-    <h1>Niranjana</h1>
-    <p>ICT Undergraduate | Aspiring Web Developer</p>
-
-    <button class="btn" onclick="scrollToContact()">Contact Me</button>
-</header>
-
-<div class="container">
-
-    <div class="card">
-        <h2>👋 Introduction</h2>
-        <p>
-            I am Niranjana, an undergraduate student in Information and Communication Technology
-            at the Faculty of Technology, South Eastern University of Sri Lanka.
-            My career goal is to become a professional full-stack web developer.
-        </p>
-    </div>
-
-    <div class="card">
-        <h2>🎓 Educational Background</h2>
-        <ul>
-            <li>G.C.E Ordinary Level – Sri Lanka</li>
-            <li>G.C.E Advanced Level – Technology Stream</li>
-            <li>BSc (Hons) in ICT – South Eastern University of Sri Lanka</li>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
-    </div>
 
-    <div class="card">
-        <h2>💼 Work / Professional Experience</h2>
-        <ul>
-            <li>Academic training in web systems and technologies</li>
-            <li>Hands-on experience with HTML, CSS, and JavaScript</li>
-            <li>Mini projects completed as part of university coursework</li>
-        </ul>
-    </div>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </nav>
 
-    <div class="card">
-        <h2>🛠 Projects</h2>
-        <ul>
-            <li><strong>Simple Counter App:</strong> JavaScript-based app</li>
-            <li><strong>BMI Calculator:</strong> HTML, CSS, JS</li>
-            <li><strong>Login Validation:</strong> Form validation page</li>
-            <li><strong>Personal Portfolio:</strong> Responsive website</li>
-        </ul>
-    </div>
+    <!-- Hero Section -->
+    <header class="hero" id="home">
 
-    <div class="card" id="contact">
-        <h2>📞 Contact Details</h2>
-        <p>Email: sasir@example.com</p>
-        <p>LinkedIn: https://linkedin.com/in/Niranjana</p>
-        <p>GitHub: https://github.com/Niranjana7777</p>
-    </div>
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-    <div class="card">
-        <h2>⭐ Additional Information</h2>
-        <ul>
-            <li>Skills: HTML, CSS, JavaScript, Basic Java</li>
-            <li>Tools: VS Code, GitHub</li>
-            <li>Hobbies: Learning new technologies, UI design</li>
-            <li>Languages: English, Tamil</li>
-        </ul>
-    </div>
+            <h1>Hi, I'm <span>Niranjana</span></h1>
 
-</div>
+            <h2>ICT Undergraduate & Aspiring Web Developer</h2>
 
-<footer>
-    © 2026 Niranjana | Personal Portfolio
-</footer>
+            <p class="hero-description">
+                Passionate about technology, web development, and creating
+                modern digital experiences. I love learning new technologies
+                and turning creative ideas into reality.
+            </p>
 
-<script src="script.js"></script>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/Niranjana7777" target="_blank">GitHub ↗</a>
+                <a href="https://linkedin.com/in/Niranjana" target="_blank">LinkedIn ↗</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-circle">
+                <img src="profile.png" alt="Niranjana Profile Photo">
+            </div>
+            <div class="floating-card">💻 Web Developer</div>
+        </div>
+
+    </header>
+
+    <main class="container">
+
+        <!-- About -->
+        <section class="section" id="about">
+            <div class="section-heading">
+                <p>GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
+            </div>
+
+            <div class="about-card">
+                <p>
+                    I am Niranjana, an undergraduate student in Information
+                    and Communication Technology at the Faculty of Technology,
+                    South Eastern University of Sri Lanka.
+                </p>
+                <p>
+                    I am interested in web development, software technologies,
+                    and designing user-friendly applications. My career goal
+                    is to become a professional full-stack web developer.
+                </p>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="section" id="education">
+            <div class="section-heading">
+                <p>MY JOURNEY</p>
+                <h2>Educational <span>Background</span></h2>
+            </div>
+
+            <div class="grid">
+                <div class="info-card">
+                    <div class="card-icon">📚</div>
+                    <h3>G.C.E Ordinary Level</h3>
+                    <p>Completed secondary education in Sri Lanka.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-icon">🎓</div>
+                    <h3>G.C.E Advanced Level</h3>
+                    <p>Technology Stream.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-icon">🏛️</div>
+                    <h3>University Education</h3>
+                    <p>Bachelor of ICT – South Eastern University of Sri Lanka.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="section">
+            <div class="section-heading">
+                <p>WHAT I HAVE LEARNED</p>
+                <h2>Professional <span>Experience</span></h2>
+            </div>
+
+            <div class="about-card">
+                <ul class="custom-list">
+                    <li>Academic training in web systems and technologies.</li>
+                    <li>Hands-on experience with HTML, CSS, and JavaScript.</li>
+                    <li>Completed mini projects as part of university coursework.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section" id="skills">
+            <div class="section-heading">
+                <p>MY TECHNICAL ABILITIES</p>
+                <h2>My <span>Skills</span></h2>
+            </div>
+
+            <div class="skills-container">
+                <div class="skill">HTML <span>90%</span><div class="progress"><div style="width:90%"></div></div></div>
+                <div class="skill">CSS <span>85%</span><div class="progress"><div style="width:85%"></div></div></div>
+                <div class="skill">JavaScript <span>70%</span><div class="progress"><div style="width:70%"></div></div></div>
+                <div class="skill">Java <span>60%</span><div class="progress"><div style="width:60%"></div></div></div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section" id="projects">
+            <div class="section-heading">
+                <p>MY RECENT WORK</p>
+                <h2>Featured <span>Projects</span></h2>
+            </div>
+
+            <div class="grid">
+                <div class="info-card project-card">
+                    <div class="card-icon">🔢</div>
+                    <h3>Simple Counter App</h3>
+                    <p>A simple interactive counter built using JavaScript.</p>
+                    <span class="tag">HTML · CSS · JS</span>
+                </div>
+
+                <div class="info-card project-card">
+                    <div class="card-icon">📊</div>
+                    <h3>BMI Calculator</h3>
+                    <p>A web application that calculates Body Mass Index.</p>
+                    <span class="tag">HTML · CSS · JS</span>
+                </div>
+
+                <div class="info-card project-card">
+                    <div class="card-icon">🔐</div>
+                    <h3>Login Validation</h3>
+                    <p>A login form with basic input validation.</p>
+                    <span class="tag">HTML · CSS · JS</span>
+                </div>
+
+                <div class="info-card project-card">
+                    <div class="card-icon">🌐</div>
+                    <h3>Personal Portfolio</h3>
+                    <p>A responsive personal website showcasing my profile.</p>
+                    <span class="tag">HTML · CSS · JS</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Additional Info -->
+        <section class="section">
+            <div class="section-heading">
+                <p>MORE ABOUT ME</p>
+                <h2>Additional <span>Information</span></h2>
+            </div>
+
+            <div class="grid">
+                <div class="info-card">
+                    <div class="card-icon">🛠️</div>
+                    <h3>Tools</h3>
+                    <p>Visual Studio Code, GitHub</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Interests</h3>
+                    <p>Learning new technologies, UI design and programming.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-icon">🌍</div>
+                    <h3>Languages</h3>
+                    <p>English and Tamil</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section" id="contact">
+            <div class="section-heading">
+                <p>LET'S CONNECT</p>
+                <h2>Contact <span>Me</span></h2>
+            </div>
+
+            <div class="contact-card">
+                <h3>Have a project or opportunity?</h3>
+                <p>Feel free to contact me. I'd love to hear from you!</p>
+
+                <a href="mailto:sasir@example.com" class="btn primary-btn">Send Me an Email ↗</a>
+
+                <div class="contact-details">
+                    <p>📧 sasir@example.com</p>
+                    <p>💻 github.com/Niranjana7777</p>
+                    <p>🔗 linkedin.com/in/Niranjana</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Niranjana. Designed with ❤️</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
